@@ -1,0 +1,7 @@
+# Repo PUBLIC — CHỈ public file .ex5 (bản đã biên dịch giao cho khách).
+# TUYỆT ĐỐI KHÔNG đưa mã nguồn .mq5 lên (chứa _LIC_SECRET — lộ là vỡ license).
+*
+!*/
+!*.ex5
+!.gitignore
+!README.md
